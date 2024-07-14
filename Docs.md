@@ -38,7 +38,7 @@ This file is where the messages that you want displayed are stored. Each message
 | `size` | Int | The height of the text, in pixels
 | `delayBetweenChars` | Int | How many milliseconds to wait before printing each character
 
-This is one "message". For multiple messages, add a comma between the {}. Note: There should be [] at the start and end of this file. If you don't want to mess around, just copy the default file's contents, and only change the parameters you need.
+This is one "message". For multiple messages, add a comma between the {}. Note: There should be [] at the start and end of this file. If you don't want to mess around, just copy the default file's contents, and only change the parameters you need. Messages are loaded in the order they are in the config file, going from top to bottom. If you want a delay between two messages, you can add a bunch of spaces to the end of a message.
 
 ### `terminal.gff`
 This is the file that ConsoleEmulator uses to  draw the terminal graphic. Read GFF's documentation to understand how it works.

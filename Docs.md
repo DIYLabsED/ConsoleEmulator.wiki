@@ -1,7 +1,7 @@
 # Using ConsoleEmulator
 
 ## Overview of files
-ConsoleEmulator uses JSON files for configuration. These files can be found in the `data` folder. `core.json` is a critical file, and cannot be renamed/deleted. `messages.json` contains the messages you want displayed, and some data. `terminal.gff` has data in the GFF format, which is used to draw the terminal. `messages.json` and `terminal.gff` can be renamed, *however you need to update their names in `core.json`!*
+ConsoleEmulator uses JSON files for configuration. These files can be found in the `data` folder. `core.json` is a critical file, and cannot be renamed/deleted. `messages.json` contains the messages you want displayed, and some data. `terminal.gff` has data in the GFF format, which is used to draw the terminal graphic. `messages.json` and `terminal.gff` can be renamed, *however you need to update their names in `core.json`!*
 
 ## Files
 ### `core.json`

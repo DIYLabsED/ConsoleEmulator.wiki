@@ -8,11 +8,13 @@ You can download the source code by going to `Code` -> `Download ZIP`. After dow
 ### If you want to just run it:
 Head to [releases](https://github.com/DIYLabsED/ConsoleEmulator/releases) and scroll down a bit, until you see the `Assets` tab. Then, download whatever `.zip` matches the operating system you are using (sorry, Mac users!). Extract it, and then open the executable inside. You can edit files in the `/data` folder as well.
 
-## Overview of files
+## How to configure ConsoleEmulator
+### Overview of files:
 ConsoleEmulator uses JSON files for configuration. These files can be found in the `data` folder. `core.json` is a critical file, and cannot be renamed/deleted. `messages.json` contains the messages you want displayed, and some data. `terminal.gff` has data in the GFF format, which is used to draw the terminal graphic. `messages.json` and `terminal.gff` can be renamed, *however you need to update their names in `core.json`!*
 
-## Files
-### `core.json`
+### Files:
+
+#### `core.json`
 
 The main configuration file. This file cannot be renamed. Inside `core.json`, there are several tags that you can configure.
 | Name | Type | Default | Description |
@@ -36,7 +38,7 @@ There are four fonts bundled with ConsoleEmulator, called `defaultFont` though `
 
 If you choose to rename/use a different `messages.json`/`terminal.gff`, you have to rename them in here as well! Pro tip: After entering the emulation, you can press TAB to reload configs. This is useful if you want to make changes and see them in real time.
 
-### `messages.json`
+#### `messages.json`
 This file is where the messages that you want displayed are stored. Each message has six tags that you need to configure:
 
 | Name | Type | Description |
@@ -48,9 +50,9 @@ This file is where the messages that you want displayed are stored. Each message
 | `size` | Int | The height of the text, in pixels
 | `delayBetweenChars` | Int | How many milliseconds to wait before printing each character
 
-This is one "message". For multiple messages, add a comma between the {}. Note: There should be [] at the start and end of this file. If you don't want to mess around, just copy the default file's contents, and only change the parameters you need. Messages are loaded in the order they are in the config file, going from top to bottom. If you want a delay between two messages, you can add a bunch of spaces to the end of a message.
+This is one "message". For multiple messages, add a comma between the {}. Note: There should be [] at the start and end of this file. If you don't want to worry about it, just copy the default file's contents, and only change the parameters you need. Messages are loaded in the order they are in the config file, going from top to bottom. If you want a delay between two messages, you can add spaces to the end of a message.
 
-### `terminal.gff`
+#### `terminal.gff`
 This is the file that ConsoleEmulator uses to  draw the terminal graphic. Read GFF's documentation to understand how it works.
 
 # How ConsoleEmulator works

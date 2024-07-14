@@ -22,7 +22,7 @@ The main configuration file. This file cannot be renamed. Inside `core.json`, th
 | `terminalWidth` | Int| `400` | Unused |
 | `terminalHeight` | Int| `500` | Unused |
 
-There are four fonts bundled with ConsoleEmulator, called `defaultFont` though `defaultFont4`. If you want to use a custom font, copy the `.ttf` font file into your `/data` folder. It is recommended to rename that file, to make it clearer where it is going to be used.
+There are four fonts bundled with ConsoleEmulator, called `defaultFont` though `defaultFont4`. If you want to use a custom font, copy the `.ttf` font file into your `/data` folder. It is recommended to rename that file, to make it easier to work with.
 
 If you choose to rename/use a different `messages.json`/`terminal.gff`, you have to rename them in here as well! Pro tip: After entering the emulation, you can press TAB to reload configs. This is useful if you want to make changes and see them in real time.
 

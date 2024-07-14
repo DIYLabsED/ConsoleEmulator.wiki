@@ -27,7 +27,7 @@ There are four fonts bundled with ConsoleEmulator, called `defaultFont` though `
 If you choose to rename/use a different `messages.json`/`terminal.gff`, you have to rename them in here as well! Pro tip: After entering the emulation, you can press TAB to reload configs. This is useful if you want to make changes and see them in real time.
 
 ### `messages.json`
-This file is where the messages that you want displayed are stored. Each message has six properties that you need to configure:
+This file is where the messages that you want displayed are stored. Each message has six tags that you need to configure:
 
 | Name | Type | Description |
 | ---- | ---- | ----------- | 

@@ -1,5 +1,13 @@
 # Using ConsoleEmulator
 
+## How to get it on your device
+
+### If you want to mess with the source code:
+You can download the source code by going to `Code` -> `Download ZIP`. After downloading, extract all the files somewhere. Note: This does not include the Java Runtime Environment. You can get it seperately, or get Processing. Processing is a free, open-source software that allows you to make graphical things easily. ConsoleEmulator was written using Processing. To get it, head to the [official website](https://processing.org/download). After that, open the `.pde` file using it. This will allow you to edit the source code as well.
+
+### If you want to just run it:
+Head to [releases](https://github.com/DIYLabsED/ConsoleEmulator/releases) and scroll down a bit, until you see the `Assets` tab. Then, download whatever `.zip` matches the operating system you are using (sorry, Mac users!). Extract it, and then open the executable inside. You can edit files in the `/data` folder as well.
+
 ## Overview of files
 ConsoleEmulator uses JSON files for configuration. These files can be found in the `data` folder. `core.json` is a critical file, and cannot be renamed/deleted. `messages.json` contains the messages you want displayed, and some data. `terminal.gff` has data in the GFF format, which is used to draw the terminal graphic. `messages.json` and `terminal.gff` can be renamed, *however you need to update their names in `core.json`!*
 
@@ -21,6 +29,8 @@ The main configuration file. This file cannot be renamed. Inside `core.json`, th
 | `defaultTextB` | Int| `0` | Blue component of the default text color |
 | `terminalWidth` | Int| `400` | Unused |
 | `terminalHeight` | Int| `500` | Unused |
+| `startX` | Int| `500` | X coordinate of top-left corner of textbox|
+| `startY` | Int| `500` | Y coordinate of top-left corner of textbox|
 
 There are four fonts bundled with ConsoleEmulator, called `defaultFont` though `defaultFont4`. If you want to use a custom font, copy the `.ttf` font file into your `/data` folder. It is recommended to rename that file, to make it easier to work with.
 

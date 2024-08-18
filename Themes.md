@@ -11,7 +11,7 @@ This chart shows what the tags do: (theme version 0)
 | themeName | Name displayed in theme select menu. |
 | creator | Creator displayed in theme select menu. |
 | version| What version of the theme system this theme follows. Themes that have a lower number than the standard ConsoleEmulator supports are not loaded. |
-| fontFile | Filepath of font that this theme uses. For the default font, use `internal/font1.ttf`. Note: Fonts referenced here must be *somewhere* in the `/data` folder. |
+| fontFile | Filepath of font that this theme uses. For the default font, use `internal/font1.ttf`. You can use an absolute path, such as `C:/Windows/Fonts/font.ttf`, or you can put the font somewhere inside CE's data folder. The latter is recommended, as it is easier to reference in your theme file, and easier to distribute. |
 | backgroundColorR | Red component of background color. |
 | backgroundColorG | Green component of background color. |
 | backgroundColorB | Blue component of background color. |

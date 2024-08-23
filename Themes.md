@@ -27,6 +27,7 @@ This chart shows what the tags do: (theme version 0)
 | unavailableColorR | Red component of color displayed when something is unavailable. |
 | unavailableColorG | Green component of color displayed when something is unavailable. |
 | unavailableColorB | Blue component of color displayed when something is unavailable. |
+| textMatrixAlpha | Transparency of text matrix background |
 
 This is an example of a complete theme:
 ```
@@ -57,6 +58,8 @@ This is an example of a complete theme:
 	"unavailableColorG" : 150,
 	"unavailableColorB" : 150,
 
+        "textMatrixAlpha" : 30,
+
 }
 ```
 It is recommended to keep `majorErrorColor` to something noticable, and `unavailableColor` grayed out, or similar.
@@ -66,5 +69,7 @@ It is recommended to keep `majorErrorColor` to something noticable, and `unavail
 The selected theme is persistent, saved to `internal/save.json`.
 
 Behavior is undefined if ConsoleEmulator is unable to read the value of a tag, or the font specified does not exist. This is being worked on.
+
+It is recommended to keep `textMatrixAlpha` low, so as to not be distracting.
 
 
